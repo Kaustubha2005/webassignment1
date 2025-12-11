@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<header>
+    <div class="container">
+        <h1 class="logo">My Portfolio</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="hero-text">
+            <div class="hero-tagline">Computer Science Student</div>
+
+            <h2>Hi, I'm <span style="color:#007d8a;">Kaustubha S</span></h2>
+
+            <img src="WhatsApp Image 2025-12-11 at 06.23.33_3dc957f2.jpg" alt="Profile Photo" 
+                 style="height: 200px; border-radius: 14px; margin-bottom: 15px;">
+
+            <p>
+                I am a passionate Computer Science Engineering student interested
+                in Web Development, Programming, and building modern applications.
+                This website contains my Resume and Bio-data.
+            </p>
+
+            <div class="hero-highlight">
+                <strong>Looking for opportunities</strong>
+                Internships and entry-level roles to learn, contribute, and grow.
+            </div>
+
+            <button id="viewResumeBtn">View Resume</button>
+        </div>
+    </section>
+
+    <section class="cards">
+        <article class="card">
+            <h3>Resume</h3>
+            <p>
+                Explore my educational background, skills, projects,
+                and strengths arranged in a clean resume format.
+            </p>
+            <a class="btn-link" href="resume.html">Go to Resume</a>
+        </article>
+
+        <article class="card">
+            <h3>Bio-data</h3>
+            <p>
+                A formal Bio-data containing my personal details, 
+                contact information, languages known, and more.
+            </p>
+            <a class="btn-link" href="biodata.html">Go to Bio-data</a>
+        </article>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; <span id="year"></span> Kaustubha S. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
